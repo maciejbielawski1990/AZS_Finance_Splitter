@@ -161,7 +161,6 @@ namespace AZS_Finanse_Splitter
         private string PrintSummary(List<Entity> entities, Entity.SectionType section)
         {
             string result = "";
-            //result += section.ToString() +";";
 
             result += entities.Where(o => o.Type == Entity.TransactionType.InCome).Sum(o => o.Value) + ";";
             result += entities.Where(o => o.Type == Entity.TransactionType.OutCome).Sum(o => o.Value) + ";";

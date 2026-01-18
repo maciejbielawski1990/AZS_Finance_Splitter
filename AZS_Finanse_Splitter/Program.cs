@@ -45,7 +45,7 @@ namespace AZS_Finanse_Splitter
             Calculator calc = new Calculator(result);
             calc.run(); 
             calc.summary();
-
+            Console.WriteLine("Koniec");
             Console.ReadKey();
 
         }
